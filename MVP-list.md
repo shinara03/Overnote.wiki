@@ -12,6 +12,6 @@
 * Logged in users can view a list of notebooks 
 ### 5. Tags
 * Logged in users can create tags for notes 
-### 6. Rick-text editing 
+### 6. Rich-text editing 
 * Logged in users can edit texts/notes
 ### 7. Production README
