@@ -39,7 +39,7 @@
 * `note_id` references `notes`
 * index on `[:author_id, note _id], unique: true`
 
-## 'tags'
+## `tags`
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
