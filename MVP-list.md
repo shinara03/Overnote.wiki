@@ -14,7 +14,7 @@ Overnote, an Evernote clone, is a note-taking application that allows users to w
 * Logged in users can edit/delete existing notebooks
 ### 5. Tags (02/15/21, 2 days)
 * Logged in users can create new tags for notes 
-* Logged in users can view all tags with all the associated notes 
+* Logged in users can view all tags and associated notes to a specific tag 
 * Logged in users can edit/delete existing tags
 ### 6. Rich-text editing (02/17/21, 2 days)
 * Logged in users can change fonts, sizes, or colors of text
