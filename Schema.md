@@ -39,7 +39,7 @@
 * index on `notebook_name, unique: true`
 * `author_id` references `users`
 * `note_id` references `notes`
-* index on `[:author_id, note _id], unique: true`
+* index on `[:author_id, :note _id], unique: true`
 
 ## `tags`
 | column name  | data type | details                        |
@@ -54,4 +54,4 @@
 * index on `tag_name, unique: true`
 * `author_id` references `users`
 * `note_id` references `notes`
-* index on `[:author_id, note _id], unique: true`
+* index on `[:author_id, :note _id], unique: true`
