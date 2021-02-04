@@ -50,21 +50,21 @@
     tags: {
       1: {
         id: 1, 
-        tag_name: "coding",
+        tagName: "coding",
         authorId: 1, 
         noteId: [1, 2]
       }, 
       2: {
         id: 2,
-        tag_name: "piano", 
+        tagName: "piano", 
         authorId: 1, 
-        noteId: [3]
+        noteId: 3
       },
       3: {
         id: 3, 
-        tag_name: "film", 
+        tagName: "film", 
         authorId: 1, 
-        noteId: [4]
+        noteId: 4
       }
     },
   },
