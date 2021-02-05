@@ -6,6 +6,7 @@
         id: 1, 
         email: "welcome@overnote.com",
         notebookId: [1, 2],
+        noteId: [1, 2, 3, 4],
         tagId: [1, 2, 3]
       }
     },
