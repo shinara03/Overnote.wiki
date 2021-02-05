@@ -1,1 +1,32 @@
-dfd
+## Routes & Components
+* `/`
+  * `Home`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* /notebooks
+  * `NotebookIndex`
+     * `NotebookIndexItem`
+* /notebooks/new
+  * `NotebookForm`
+* /notebooks/:notebookId
+  * `NotebookShow`
+* /notebooks/:notebookId/edit
+  * `NotebookForm`
+* /notebooks/:notebookId/notes
+  * `NoteIndex`
+      * `NoteIndexItem`
+* /notebooks/:notebookId/notes/new
+  * `NoteForm`
+* /notebooks/:notebookId/notes/:noteId
+  * `NoteShow`
+* /notebooks/:notebookId/notes/:noteId/edit
+  * `NoteForm`
+* /tags
+  * `TagIndex`
+      * `TagIndexItem` 
+* /tags/new
+  * `TagForm`
+* /tags/:tagId/edit
+  * `TagForm`
