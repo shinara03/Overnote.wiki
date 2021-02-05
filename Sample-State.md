@@ -4,7 +4,7 @@
     users: {
       1: {
         id: 1, 
-        email: welcome@overnote.com,
+        email: "welcome@overnote.com",
         notebookId: [1, 2],
         tagId: [1, 2, 3]
       }
