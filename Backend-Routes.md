@@ -1,3 +1,9 @@
+## HTML
+
+* `GET StaticPagesController#root`
+
+## API Endpoints
+
 ### `users`
 * `GET/api/users` - returns information of the users 
 * `GET/api/users/:id` - returns information of the specified user
