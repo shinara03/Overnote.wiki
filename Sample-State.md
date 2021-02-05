@@ -4,7 +4,9 @@
     users: {
       1: {
         id: 1, 
-        email: welcome@overnote.com
+        email: welcome@overnote.com,
+        notebookId: [1, 2],
+        tagId: [1, 2, 3]
       }
     },
     notes: {
@@ -12,25 +14,29 @@
         id: 1,
         title: "Ruby 101",
         body: "puts 'hello, word!'",
-        authorId: 1
+        notebookId: 1,
+        tagId: 1
       },
       2: {
         id: 2, 
         title: "Javascript 101", 
         body: "don't forget to put semicolon at the end",
-        authorId: 1
+        notebookId: 1,
+        tagId: 1
       },
       3: {
         id: 3, 
         title: "Piano 101",
         body: "do re mi fa so la ti do", 
-        authorId: 1
+        notebookId: 2,
+        tagId: 2
       },
       4: {
         id: 4, 
         title: "Film 101", 
         body: "Avengers assemble",
-        authorId: 1
+        notebookId: 2,
+        tagId: 3
       }
     },
     notebooks: {
