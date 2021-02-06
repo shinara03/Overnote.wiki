@@ -12,6 +12,8 @@
   * `NotebookForm`
 * /notebooks/:notebookId
   * `NotebookShow`
+     * `NoteIndex`
+        * `NoteIndexItem`
 * /notebooks/:notebookId/edit
   * `NotebookForm`
 * /notebooks/:notebookId/notes
